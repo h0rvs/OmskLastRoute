@@ -5,7 +5,7 @@
 
 > Зима, Любинский проспект, 1800 метров до конца маршрута и пассажиры, которые «забыли» заплатить за проезд. Довези всех, не потеряй выручку и не пропусти экскурсию по городу.
 
-![Скриншот](Screenshots/1.png)
+![Скриншот](Assets/Screenshots/1.png)
 
 
 ---
@@ -147,8 +147,8 @@ Screenshots/    скриншоты для README
 
 | Старт | Поездка |
 |---|---|
-| ![](Screenshots/1.png) | ![](Screenshots/2.png) |
+| ![](Assets/Screenshots/1.png) | ![](Assets/Screenshots/2.png) |
 
 | Достопримечательность | Победа |
 |---|---|
-| ![](Screenshots/3.png) | ![](Screenshots/4.png) |
+| ![](Assets/Screenshots/3.png) | ![](Assets/Screenshots/4.png) |
