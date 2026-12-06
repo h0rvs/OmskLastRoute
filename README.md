@@ -72,7 +72,7 @@
 
 **Готовый билд (Windows)**
 
-1. Скачайте архив из раздела **Releases** (или папки `Build`).
+1. **Скачать билд:** [OmskLastRoute v1.0 (Windows)](https://github.com/h0rvs/OmskLastRoute/releases/tag/v1.0)
 2. Распакуйте и запустите `OmskLastRoute.exe`. Установленный Unity не нужен.
 
 **Из исходников**
